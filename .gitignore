@@ -1,0 +1,4 @@
+.env
+.mail_state/
+.pycache/
+__pycache__/
